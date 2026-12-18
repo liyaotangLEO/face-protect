@@ -1,0 +1,9 @@
+__pycache__/
+node_modules/
+faces.json
+plan.json
+grid-*.png
+edit-*.png
+result.png
+.DS_Store
+Thumbs.db
